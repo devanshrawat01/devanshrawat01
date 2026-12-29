@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**devanshrawat01/devanshrawat01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Devansh Rawat 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Scientist | AI/ML Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a B.Tech student passionate about technology, data, and artificial intelligence. I enjoy exploring new ideas, experimenting with technologies, and building practical projects.
+
+### About Me
+
+- 🎓 B.Tech Student
+- 🌱 Currently learning Python, Data Science and Machine Learning
+- 🔍 Interested in Data Analytics, AI/ML and intelligent systems
+- 🛠️ Building projects to strengthen my technical skills
+- 🎯 Focused on continuous learning and practical problem-solving
+
+### Tech Stack
+
+**Languages:** Python, C, C++
+
+**Currently Exploring:** Data Science, Machine Learning, SQL
+
+**Tools:** Git, GitHub, VS Code
+
+### Featured Projects
+
+Projects will be showcased here as they are completed and documented.
+
+### Connect With Me
+
+- GitHub: https://github.com/YOUR_USERNAME
+
+---
+
+*Learning, experimenting, and building one project at a time.*
